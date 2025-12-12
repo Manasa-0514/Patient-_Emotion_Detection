@@ -1,0 +1,72 @@
+/* FusionAnalysis.css */
+
+.fusion-analysis-panel {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.section-title h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+.fusion-confidence {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 15px 20px;
+  background: #f3f4f6;
+  border-radius: 10px;
+}
+
+.confidence-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #4b5563;
+}
+
+.confidence-value {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.modality-risk {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.modality-item {
+  background: #f9fafb;
+  padding: 10px 12px;
+  border-radius: 8px;
+  flex: 1;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.modality-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.modality-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  margin-bottom: 5px;
+}
+
+.modality-value {
+  font-size: 18px;
+  font-weight: 700;
+}

@@ -1,0 +1,75 @@
+.emotion-chart {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 25px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.emotion-chart h2 {
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  color: #4facfe;
+  font-weight: 600;
+}
+
+.emotions-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.emotion-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.emotion-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 120px;
+}
+
+.emotion-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.emotion-name {
+  font-size: 1rem;
+  color: #fff;
+  font-weight: 500;
+}
+
+.emotion-bar-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+  max-width: 300px;
+}
+
+.emotion-bar {
+  flex: 1;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.emotion-fill {
+  height: 100%;
+  border-radius: 5px;
+  transition: width 1s ease;
+}
+
+.emotion-value {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  min-width: 40px;
+  text-align: right;
+}

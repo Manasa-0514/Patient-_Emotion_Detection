@@ -1,0 +1,213 @@
+/* ===== Global Styles ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ===== Header & Footer ===== */
+.header {
+  text-align: center;
+  padding: 20px 0;
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.header .small {
+  font-weight: 400;
+  color: #fff8;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 12px 0;
+  background: linear-gradient(90deg, #11998e, #38ef7d);
+  border-radius: 8px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+  font-weight: 500;
+}
+
+/* ===== Dashboard Grid ===== */
+.grid, .dashboard-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .grid, .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Cards ===== */
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+}
+
+/* ===== Patient Card ===== */
+.patient-card {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.25);
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  transition: background 0.3s ease;
+}
+
+.patient-card:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.patient-card img {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  margin-right: 16px;
+  border: 2px solid #00e5ff;
+}
+
+.patient-card h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #fff;
+}
+
+/* ===== Webcam Panel ===== */
+.webcam-panel {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* Webcam frame */
+.webcam-frame {
+  border: 4px solid #ffdd00;
+  border-radius: 12px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 420px;
+  margin: auto;
+  box-shadow: 0 0 25px #ffdd0088;
+}
+
+/* ===== Chart Wrapper ===== */
+.chart-wrapper {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 22px rgba(0,0,0,0.25);
+}
+
+/* ===== Alert Banner ===== */
+.alert-banner {
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  text-align: center;
+  animation: pulse 1.2s infinite;
+  font-size: 16px;
+}
+
+.alert-warning {
+  background: #ffcc00cc;
+  color: #442200;
+}
+
+.alert-danger {
+  background: #ff4444cc;
+  color: #330000;
+}
+
+.alert-success {
+  background: #00cc66cc;
+  color: #002b12;
+}
+
+.alert-info {
+  background: #00aaffcc;
+  color: #002233;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* ===== Buttons ===== */
+.btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: #ff512f;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #dd2476;
+}
+
+.btn-danger {
+  background: #e63946;
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background: #b92630;
+}
+
+/* ===== Misc Helpers ===== */
+.small {
+  font-size: 0.9em;
+  opacity: 0.85;
+}
+
+.spacer-20 {
+  height: 20px;
+}
+
+.spacer-100 {
+  height: 100px;
+}
+
+.spacer-120 {
+  height: 120px;
+}
